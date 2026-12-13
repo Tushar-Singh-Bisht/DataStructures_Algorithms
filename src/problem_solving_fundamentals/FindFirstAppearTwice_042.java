@@ -27,8 +27,9 @@ public class FindFirstAppearTwice_042 {
 			if (set.contains(arr)) {
 				System.out.print(arr + " ");
 				break;
-			} else
+			} else {
 				set.add(arr);
+			}
 		}
 	}
 }
