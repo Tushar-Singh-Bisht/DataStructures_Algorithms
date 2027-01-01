@@ -1,3 +1,4 @@
+
 class Department {
 	String name;
 
@@ -8,7 +9,7 @@ class Department {
 
 class Student {
 	String name;
-	Department aggregation; // Department
+	Department aggregation;
 
 	Student(String name, Department aggregation) {
 		this.name = name;
@@ -16,14 +17,16 @@ class Student {
 	}
 
 	void show() {
-		System.out.println(name + "Tushar Singh Bisht " + aggregation.name);
+		System.out.println(name + " Belongs To : " + aggregation.name);
 	}
 }
 
 public class Aggregation {
 	public static void main(String[] args) {
 		Department d = new Department("Computer Science");
+
 		Student s = new Student("Tushar Singh Bisht", d);
+
 		s.show();
 	}
 }
